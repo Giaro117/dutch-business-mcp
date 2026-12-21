@@ -1,0 +1,31 @@
+{
+  "name": "dutch-business-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "description": "Five Dutch business data tools for MCP, with a deterministic offline directory and opt-in provider adapters.",
+  "engines": {
+    "node": ">=24.14.0 <25"
+  },
+  "scripts": {
+    "start": "node build/src/cli.js",
+    "demo": "node build/src/demo.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "biome check src tests",
+    "format": "biome check --write src tests",
+    "test": "npm run build && node --test build/tests/*.test.js",
+    "check": "npm run lint && npm run typecheck && npm test && npm run demo"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "24.19.5",
+    "@modelcontextprotocol/client": "2.6.0",
+    "typescript": "5.9.3"
+  }
+}

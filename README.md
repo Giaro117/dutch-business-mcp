@@ -54,6 +54,8 @@ npm run check
 npm audit
 ```
 
+GitHub runs the same `npm run check` on every pull request and on `main`. See the [workflow](.github/workflows/checks.yml).
+
 The checks run Biome, strict TypeScript, a build, Node tests and the local client. [Protocol tests](tests/stdio.test.ts) use a real child process. [Provider tests](tests/providers.test.ts) use simulated HTTP responses. [Transport tests](tests/transport.test.ts) cover size limits, busy services, timeouts and redirects.
 
 Online adapters require explicit host and call settings. Their current behaviour against live providers has not been verified. Keep the defaults for portfolio review. This tool cannot verify bank account ownership, authorise payments or make a tax determination.

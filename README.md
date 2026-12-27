@@ -1,5 +1,7 @@
 # Dutch business tools for MCP
 
+[![Checks](https://github.com/Giaro117/dutch-business-mcp/actions/workflows/checks.yml/badge.svg)](https://github.com/Giaro117/dutch-business-mcp/actions/workflows/checks.yml)
+
 A small TypeScript server for looking up Dutch addresses and businesses, checking VAT IDs and inspecting IBAN structure. It runs over standard input and output. The default session needs no API keys, network service or language model.
 
 **Node.js 24 · TypeScript · MCP SDK · Zod**

@@ -62,4 +62,4 @@ The checks run Biome, strict TypeScript, a build, Node tests and the local clien
 
 Online adapters require explicit host and call settings. Their current behaviour against live providers has not been verified. Keep the defaults for portfolio review. This tool cannot verify bank account ownership, authorise payments or make a tax determination.
 
-See the [source and dependency notices](NOTICE.md).
+See the [source and dependency notices](NOTICE.md). Released under the [MIT License](LICENSE).

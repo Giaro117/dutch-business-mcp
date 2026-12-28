@@ -4,4 +4,4 @@ This independent implementation was written for a personal portfolio with AI ass
 
 [The TypeScript MCP SDK](https://github.com/modelcontextprotocol/typescript-sdk) is provided under Apache-2.0. Zod uses the MIT licence. The [dependency manifest](package.json) and [lockfile](package-lock.json) identify the packages installed by the build. Their respective licences remain in effect.
 
-The application source is published for portfolio review. No additional open-source licence is granted for this edition.
+The application source is available under the [MIT License](LICENSE). Third-party packages, fonts, icons and data keep their own licences.
